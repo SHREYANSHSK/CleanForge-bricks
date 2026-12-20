@@ -1,6 +1,8 @@
 name: cleanforge_feature
+
 description: "DEPRECATED: Legacy feature-generation Mason brick. Use CleanForge CLI for new projects: https://github.com/SHREYANSHSK/cleanforge-cli"
 version: 1.0.1+2
+
 repository: https://github.com/SHREYANSHSK/CleanForge-bricks
 
 environment:

@@ -1,5 +1,6 @@
 # CleanForge Bricks 🏗️
 
+
 > **Deprecated:** CleanForge Bricks is no longer actively maintained. For new Flutter projects, use [CleanForge CLI](https://github.com/SHREYANSHSK/cleanforge-cli), which provides Clean Architecture scaffolding with multiple state management options, AST method evolution, and AI agent rules. See the CLI repository for setup and usage instructions.
 
 A collection of Mason bricks for generating Flutter applications using Clean Architecture with GetX state management.
@@ -17,6 +18,7 @@ CleanForge Bricks provides a robust toolkit for scaffolding Flutter applications
 - 🔧 **Customizable**: Extensive hooks for customization
 
 ## Installation 💻
+
 
 ```bash
 # Install Mason CLI globally
