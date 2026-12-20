@@ -1,5 +1,7 @@
 # CleanForge Hooks Documentation
 
+> **Deprecated:** These hooks belong to the legacy CleanForge Mason bricks, which are no longer actively maintained. For new Flutter projects, use [CleanForge CLI](https://github.com/SHREYANSHSK/cleanforge-cli) for more scaffolding features and options.
+
 This guide explains the hooks used in CleanForge bricks and their functionality. Hooks are special scripts that run before (`pre_gen.dart`) and after (`post_gen.dart`) the brick generation process.
 
 [← Back to Main Documentation](README.md) | [Feature Guide →](FEATURE_GUIDE.md)

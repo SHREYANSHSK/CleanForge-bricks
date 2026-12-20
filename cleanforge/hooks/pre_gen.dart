@@ -3,6 +3,9 @@ import 'dart:io';
 import 'package:mason/mason.dart';
 
 Future<void> run(HookContext context) async {
+  context.logger.warn(
+      'DEPRECATED: CleanForge Bricks is no longer actively maintained. Use CleanForge CLI for new projects and more features: https://github.com/SHREYANSHSK/cleanforge-cli');
+
   final mode = (context.vars['mode'] as String?)?.trim() ?? 'new_project';
   var projectName = (context.vars['project_name'] as String?)?.trim() ?? '';
   final stateManagement =

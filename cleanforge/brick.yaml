@@ -1,6 +1,6 @@
 name: cleanforge
-description: "Generates Clean architecture with Data, Domain, Presentation layers, state management, and necessary packages"
-version: 1.0.1+1
+description: "DEPRECATED: Legacy Clean Architecture Mason brick. Use CleanForge CLI for new projects: https://github.com/SHREYANSHSK/cleanforge-cli"
+version: 1.0.1+3
 repository: https://github.com/SHREYANSHSK/CleanForge-bricks
 
 # The following defines the environment for the current brick.
